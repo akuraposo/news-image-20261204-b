@@ -358,7 +358,7 @@ BADGE_OFF = {7: (-20, -20)}
 MAP_LABELS = [
     (-100, 62, "NORTH AMERICA"),
     (-60, -12, "SOUTH AMERICA"),
-    (8, -8, "AFRICA"),    (80, 52, "ASIA"),
+    (-2, -14, "AFRICA"),    (80, 52, "ASIA"),
     (125, -28, "AUSTRALIA"),
     (-150, -28, "PACIFIC OCEAN"),
     (-30, -38, "ATLANTIC OCEAN"),
